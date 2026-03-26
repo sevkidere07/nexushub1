@@ -33,7 +33,7 @@ export default function Landing() {
           </Link>
         </div>
 
-        <Link to="/admin" className="mt-12 inline-block text-gray-600 text-sm hover:text-gray-400 transition-colors">
+        <Link to="/admin" className="mt-8 inline-block text-gray-400 text-sm hover:text-accent transition-colors border border-dark-border px-6 py-2 rounded-lg">
           Admin Girişi
         </Link>
       </div>
